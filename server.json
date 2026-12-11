@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.plugbarn/sparkle",
+  "title": "Sparkle by PlugBarn",
+  "description": "Search PlugBarn's catalog of checked AI connectors, skills and prompts, and install them for you.",
+  "version": "1.0.0",
+  "websiteUrl": "https://plugbarn.com",
+  "repository": {
+    "url": "https://github.com/plugbarn/sparkle",
+    "source": "github"
+  },
+  "icons": [
+    { "src": "https://plugbarn.com/logo-512.png", "mimeType": "image/png", "sizes": ["512x512"] }
+  ],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://plugbarn.com/mcp" }
+  ]
+}
