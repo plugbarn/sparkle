@@ -3,16 +3,25 @@
   "name": "com.plugbarn/sparkle",
   "title": "Sparkle by PlugBarn",
   "description": "Search PlugBarn's catalog of checked AI connectors, skills and prompts, and install them for you.",
-  "version": "1.0.0",
-  "websiteUrl": "https://plugbarn.com",
+  "version": "1.0.1",
+  "websiteUrl": "https://plugbarn.com/sparkle",
   "repository": {
     "url": "https://github.com/plugbarn/sparkle",
     "source": "github"
   },
   "icons": [
-    { "src": "https://plugbarn.com/logo-512.png", "mimeType": "image/png", "sizes": ["512x512"] }
+    {
+      "src": "https://plugbarn.com/logo-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
   ],
   "remotes": [
-    { "type": "streamable-http", "url": "https://plugbarn.com/mcp" }
+    {
+      "type": "streamable-http",
+      "url": "https://plugbarn.com/mcp"
+    }
   ]
 }

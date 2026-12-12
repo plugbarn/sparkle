@@ -1,0 +1,10 @@
+{
+  "name": "sparkle-by-plugbarn",
+  "displayName": "Sparkle by PlugBarn",
+  "description": "Search PlugBarn's catalog of checked AI connectors, skills and prompts, and get install steps for your AI.",
+  "author": { "name": "PlugBarn", "email": "hello@plugbarn.com", "url": "https://plugbarn.com" },
+  "homepage": "https://plugbarn.com/sparkle",
+  "repository": "https://github.com/plugbarn/sparkle",
+  "license": "MIT",
+  "logo": "https://plugbarn.com/logo-512.png"
+}
